@@ -14,8 +14,9 @@ There about 10 combinations for 50+y EHTW T63 runs, including ECHAM only, ECHAM/
 **2. cs run: (ECHAM/SIT)**
 
     cl.T63L31.10.24.1000010100: 
-    AGCM+one-column ocean model+ nudging >10m depth OCN Temperature (OT) with 1 mo time scale,
-    nudging >100m OT with 1d time scale, no sea ice nudging)
+    AGCM+one-column ocean model+ nudging >10m depth OCN Temperature (OT) 
+    with 1 mo time scale, nudging >100m OT with 1d time scale, no sea 
+    ice nudging).
     Resolution: T63
     Time: 1000-1049
     ALPS Path： ${ALPS_PATH}/T63/csnn1m1dF.T63.10.24.1000010100
@@ -33,7 +34,8 @@ There about 10 combinations for 50+y EHTW T63 runs, including ECHAM only, ECHAM/
     CLOUD Path： ${CLOUD_PATH}/T63/cobinn.T63O1.9.8.100001011y
     分析平台 Path： ${CLOUDA_PATH}/T63/cobinn.T63O1.9.8.100001011y
     網頁版雲端資料的分享平台： 
-    http://140.110.142.5/owncloud/index.php/apps/filesdir=/exp/T63/cobinn.T63O1.9.8.100001011y
+    http://140.110.142.5/owncloud/index.php/apps/filesdir=/exp/T63/
+    cobinn.T63O1.9.8.100001011y
        
 ***
 
@@ -47,7 +49,8 @@ There about 10 combinations for 50+y EHTW T63 runs, including ECHAM only, ECHAM/
     CLOUD Path： ${CLOUD_PATH}/T63/cw5ob.T63O1.9.91.1200010100
     分析平台 Path： ${CLOUDA_PATH}/T63/cw5ob.T63O1.9.91.1200010100
     網頁版雲端資料的分享平台：
-    http://140.110.142.5/owncloud/index.php/apps/filesdir=/exp/T63/cw5ob.T63O1.9.91.1200010100
+    http://140.110.142.5/owncloud/index.php/apps/filesdir=/exp/T63/
+    cw5ob.T63O1.9.91.1200010100
     You can find current at 
     https://www.dropbox.com/sh/2boigc3hlnyf4iy/lgUdcU5R6F
          
@@ -55,7 +58,8 @@ There about 10 combinations for 50+y EHTW T63 runs, including ECHAM only, ECHAM/
 
 **5. cob run:**
 
-    cob.T63O1Z60.10.16.1000010100: (ocn with 60 levels) (300-y runs completed)
+    cob.T63O1Z60.10.16.1000010100: 
+    (ocn with 60 levels)(300-y runs completed)
     Cold start with default run.
     Resolution: T63
     Time: 1000-1300
@@ -63,7 +67,8 @@ There about 10 combinations for 50+y EHTW T63 runs, including ECHAM only, ECHAM/
     CLOUD Path： ${CLOUD_PATH}/T63/cob.T63O1Z60.10.16.1000010100
     分析平台 Path： ${CLOUDA_PATH}/T63/cob.T63O1Z60.10.16.1000010100
     網頁版雲端資料的分享平台： 
-    http://140.110.142.5/owncloud/index.php/apps/filesdir=/exp/T63/cob.T63O1Z60.10.16.1000010100
+    http://140.110.142.5/owncloud/index.php/apps/filesdir=/exp/T63/
+    cob.T63O1Z60.10.16.1000010100
     You can see preliminary analysis at: 
     https://www.dropbox.com/sh/yazf05kfh06ms5d/JTR64EZTfK
 
@@ -81,7 +86,8 @@ There about 10 combinations for 50+y EHTW T63 runs, including ECHAM only, ECHAM/
 
 **7. cob run:**
 
-    cob.T63O1Z60.10.226.1000010100: (ocn with 60 levels) (60-y runs completed)
+    cob.T63O1Z60.10.226.1000010100: 
+    (ocn with 60 levels) (60-y runs completed)
     Resolution: T63
     Time: 1000-1060
     OCN dynamically coupled with one column ocean (SIT) at each ATM time step.
@@ -94,7 +100,8 @@ There about 10 combinations for 50+y EHTW T63 runs, including ECHAM only, ECHAM/
 
 **8. cod run:**
        
-    cod.T63O1Z60.10.238.1000010100: (ocn with 60 levels) (100-y runs completed)
+    cod.T63O1Z60.10.238.1000010100: 
+    (ocn with 60 levels) (100-y runs completed)
     Resolution: T63
     Time: 1000-1099
     OCN dynamically coupled with one column ocean (SIT) at daily interval.
@@ -107,8 +114,10 @@ There about 10 combinations for 50+y EHTW T63 runs, including ECHAM only, ECHAM/
 
 **9. cod1m1m1mF run:**
 
-    cod1m1m1mF.T63O1Z60.10.24.1000010100: (ocn with 60 levels) (50-y runs completed)
-    AGCM+3-d ocean model with 1m (0-10m depth) 1m (10-100m depth) 1m (>100m depth) Nudging (ECHAM/SIT/TIMCOM)
+    cod1m1m1mF.T63O1Z60.10.24.1000010100: 
+    (ocn with 60 levels) (50-y runs completed)
+    AGCM+3-d ocean model with 1m (0-10m depth) 1m (10-100m depth) 
+    1m (>100m depth) Nudging (ECHAM/SIT/TIMCOM)
     Using WOA ocean profile data for nudging.
     Resolution: T63
     Time: 1000-1049
@@ -121,7 +130,8 @@ There about 10 combinations for 50+y EHTW T63 runs, including ECHAM only, ECHAM/
 
 **10. codq run:**
 
-    codq.T63O1Z60.10.24.1000010100: (ocn with 60 levels) (100-y runs completed)
+    codq.T63O1Z60.10.24.1000010100: 
+    (ocn with 60 levels) (100-y runs completed)
     AGCM+3-d ocean model with q-flux adjustment (ECHAM/SIT/TIMCOM)
     Using WOA ocean profile data for nudging.
     Resolution: T63
@@ -136,7 +146,8 @@ There about 10 combinations for 50+y EHTW T63 runs, including ECHAM only, ECHAM/
 
 **11. cod.T63O1Z60.10.334.1000010100 run:**
 
-    cod.T63O1Z60.10.334.1000010100: (ocn with 60 levels) (14-y runs completed)
+    cod.T63O1Z60.10.334.1000010100: 
+    (ocn with 60 levels) (14-y runs completed)
     AGCM+3-d ocean model with high-current killer (ECHAM/SIT/TIMCOM)
     damp_high_vel(i,j,ih)=DAMP_high_current*(ABS(W(i,j,KB(i,j,ih),ih))/2.E5_dp+MERGE(1._dp,0._dp,lhigh_current(i,j,ih))) 
     and damp_high_vel for all the depths
