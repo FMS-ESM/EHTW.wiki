@@ -150,8 +150,8 @@ There about 10 combinations for 50+y EHTW T63 runs, including ECHAM only, ECHAM/
     (ocn with 60 levels) (14-y runs completed)
     AGCM+3-d ocean model with high-current killer (ECHAM/SIT/TIMCOM)
     damp_high_vel(i,j,ih)=
-    DAMP_high_current*(ABS(W(i,j,KB(i,j,ih),ih))/2.E5_dp
-    +MERGE(1._dp,0._dp,lhigh_current(i,j,ih))) 
+      DAMP_high_current*(ABS(W(i,j,KB(i,j,ih),ih))/2.E5_dp
+      +MERGE(1._dp,0._dp,lhigh_current(i,j,ih))) 
     and damp_high_vel for all the depths
     Resolution: T63
     Time: 1000-1014
@@ -159,5 +159,6 @@ There about 10 combinations for 50+y EHTW T63 runs, including ECHAM only, ECHAM/
     ALPS Path： ${ALPS_PATH}/T63/cod.T63O1Z60.10.334.1000010100
     You can see preliminary analysis at: 
     https://www.dropbox.com/sh/kli6ypbbze01c7l/AAADUsy7wqlfR1KGXEOi3E3Oa
-    https://www.dropbox.com/s/0beapkh6lzfpesd/cod.T63O1Z60.10.334.sitwt-obswt.tend.Global.jpg
+    https://www.dropbox.com/s/0beapkh6lzfpesd/
+    cod.T63O1Z60.10.334.sitwt-obswt.tend.Global.jpg
   
