@@ -8,7 +8,8 @@ CSL=-30 m asl, SST and SIC in 1050-1079 from the  Millennium project, land use (
     * blizzard.dkrz.de：
     /work/scratch/m/m214004/exp/T63/hskm2.T63.10.237.1050010100/ymon/grb
     * 網頁版雲端資料的分享平台：
-    http://140.110.142.5/owncloud/index.php/apps/files?dir=/exp/T63/hskm2.T63.10.237.1050010100
+    http://140.110.142.5/owncloud/index.php/apps/files?dir=/exp/T63/
+    hskm2.T63.10.237.1050010100
     * ALPS Path：
     ${ALPS_PATH}/T63/hskm2.T63.10.237.1050010100
     
@@ -19,7 +20,8 @@ Same as hskm2, but CSL=-27 m asl
     * blizzard.dkrz.de：
     /work/scratch/m/m214004/exp/T63/hskm3.T63.10.237.1050010100/ymon/grb
     * 網頁版雲端資料的分享平台：
-    http://140.110.142.5/owncloud/index.php/apps/files?dir=/exp/T63/hskm3.T63.10.237.1050010100
+    http://140.110.142.5/owncloud/index.php/apps/files?dir=/exp/T63/
+    hskm3.T63.10.237.1050010100
     * ALPS Path：
     ${ALPS_PATH}/T63/hskm3.T63.10.237.1050010100
     
@@ -30,7 +32,8 @@ Same as hskm2, but CSL=-33 m asl
     * blizzard.dkrz.de：
     /work/scratch/m/m214004/exp/T63/hskm4.T63.10.237.1050010100/ymon/grb
     * 網頁版雲端資料的分享平台：
-    http://140.110.142.5/owncloud/index.php/apps/files?dir=/exp/T63/hskm4.T63.10.237.1050010100
+    http://140.110.142.5/owncloud/index.php/apps/files?dir=/exp/T63/
+    hskm4.T63.10.237.1050010100
     * ALPS Path：
     ${ALPS_PATH}/T63/hskm4.T63.10.237.1050010100
 
