@@ -6,14 +6,11 @@ The major significant model development in our current implementation is its inc
 
 We should note that SIT is not only a pseudo atmosphere-ocean coupler but also a “simplified” 1-D ocean model which can have very high resolution in the ocean top 10 m or so. The average of 0-10m SIT result is then feeding into the ocean model as the OCN boundary condition. Since it is a simplified 1-D ocean model, SIT can do more than a coupler. Our coupled simulation shall have some characteristics resolving high frequency atmospheric-oceanic dynamics.
 
-ECHAM5/SIT:
+**ECHAM5/SIT：**
 
 It is a coupled AGCM (ECHAM5)(e.g. [Rockner et al., 2006](http://journals.ametsoc.org/doi/abs/10.1175/JCLI3824.1)) with a one-column ocean model (SIT)([Tsuang et al., 2001](https://www.dropbox.com/s/cjo6q9ekbd46qu2/mpi_report_316.pdf)). The original atmospheric model is taken from ECHAM 5.4. SIT denotes for Snow/Ice/Thermocline solver. SIT solves the vertical heat diffusion equation for temperatures in snow, ice and water column in a tri-diagonal matrix. This solver is numerically unconditional stable. Hence, melting and refreeze of a thin sea ice, as well as the warm layer and the cool skin in the upper few meters of a water column can be resolved. This can give a unique surface diurnal cycle of ocean within the climate models. The solver has been improved for ocean cool skin simulation ([Tu and Tusang, 2005](http://onlinelibrary.wiley.com/store/10.1029/2005GL024252/asset/grl20546.pdf?v=1&t=hrh9pxmu&s=cdd8204e2f392f4d14219e2a26431321a511b9f9)) and better formulation for skin temperature simulations of sea surface, ice-sheet surface and snow surface (Tsuang et al., 2009), and has been applied for South China Sea SST simulation ([Lan et al., 2010](http://tao.cgu.org.tw/pdf/v212p325.pdf)).
 
-
-----
-
-'''Reference：'''
+**Reference：**
 
 Jarraud, M., Girrard, C. and Geleyn, J.-F. (1982): Note on a possible linearization of the vorticity equation in a primitive spectral model. Research Activities in Atmospheric and Ocean Modelling, Report No. 3, Working Group on Numerical Experimentation, Geneva.
 
