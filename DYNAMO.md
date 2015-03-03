@@ -53,7 +53,7 @@
 
 **Hindcasting run:**
 
-**1. Daily SST **
+**1. Daily SST**
 
     (Prescribed TMI SST)(ECHAM)(a1bmt)
     Using TMI daily SST.
