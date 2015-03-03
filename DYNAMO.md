@@ -1,8 +1,9 @@
 **Nudging run:**
 
 **1. Daily SST (Prescribed TMI SST)(ECHAM)**
-       Resolution: T106(~125km)
-       Time: 2011.09-2011.12
+
+    Resolution: T106(~125km)
+    Time: 2011.09-2011.12
 
     * 網頁版雲端資料的分享平台：
     http://140.110.142.5/owncloud/index.php/apps/files?dir=/exp/mjo2011eraia/
@@ -14,10 +15,12 @@
 
 ***
 
-    2) 1-d ocn 10d Nudging (AGCM+1D Ocean with 10d nudging)(ECHAM/SIT)
-       Using TMI daily SST and ncep_r2 seaice and Ishii ocean profile data.
-       Resolution: T106(~125km)
-       Time: 2011.09-2011.12
+**2. 1-d ocn 10d Nudging** 
+
+    (AGCM+1D Ocean with 10d nudging)(ECHAM/SIT)
+    Using TMI daily SST and ncep_r2 seaice and Ishii ocean profile data.
+    Resolution: T106(~125km)
+    Time: 2011.09-2011.12
     
     * 網頁版雲端資料的分享平台：
     http://140.110.142.5/owncloud/index.php/apps/files?dir=/exp/mjo2011eraia/
@@ -28,10 +31,13 @@
     ${CLOUDA_PATH}/mjo2011eraia/pn1sti.T106.9.8.mjo2011eraia.20110915
 
 ***
-    3) 3-d ocn ERAIA data Nudging (AGCM+3D Ocean)(ECHAM/SIT/TIMCOM)
-       Using TMI daily SST and ncep_r2 seance and Ishii ocean profile data.
-       Resolution: T106(~125km)
-       Time: 2011.09-2011.12
+
+**3. 3-d ocn ERAIA data Nudging**
+
+    (AGCM+3D Ocean)(ECHAM/SIT/TIMCOM)
+    Using TMI daily SST and ncep_r2 seance and Ishii ocean profile data.
+    Resolution: T106(~125km)
+    Time: 2011.09-2011.12
     
     * 網頁版雲端資料的分享平台：
     http://140.110.142.5/owncloud/index.php/apps/filesdir=/exp/mjo2011eraia/
