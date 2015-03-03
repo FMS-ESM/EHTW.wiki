@@ -19,7 +19,8 @@ There about 10 combinations for 50+y EHTW T63 runs, including ECHAM only, ECHAM/
     Resolution: T63
     Time: 1000-1049
     ALPS Path： ${ALPS_PATH}/T63/csnn1m1dF.T63.10.24.1000010100
-    You can find preliminary analysis at https://www.dropbox.com/sh/1h87hysgbidkxfa/AAAg55dyOqwLVek5Jqwm_MEGa
+    You can find preliminary analysis at 
+    https://www.dropbox.com/sh/1h87hysgbidkxfa/AAAg55dyOqwLVek5Jqwm_MEGa
 
 ***
 
@@ -31,7 +32,8 @@ There about 10 combinations for 50+y EHTW T63 runs, including ECHAM only, ECHAM/
     ALPS Path： ${ALPS_PATH}/T63/cobinn.T63O1.9.8.100001011y
     CLOUD Path： ${CLOUD_PATH}/T63/cobinn.T63O1.9.8.100001011y
     分析平台 Path： ${CLOUDA_PATH}/T63/cobinn.T63O1.9.8.100001011y
-    網頁版雲端資料的分享平台： http://140.110.142.5/owncloud/index.php/apps/filesdir=/exp/T63/cobinn.T63O1.9.8.100001011y
+    網頁版雲端資料的分享平台： 
+    http://140.110.142.5/owncloud/index.php/apps/filesdir=/exp/T63/cobinn.T63O1.9.8.100001011y
        
 ***
 
@@ -44,8 +46,10 @@ There about 10 combinations for 50+y EHTW T63 runs, including ECHAM only, ECHAM/
     ALPS Path： ${ALPS_PATH}/T63/cw5ob.T63O1.9.91.1200010100
     CLOUD Path： ${CLOUD_PATH}/T63/cw5ob.T63O1.9.91.1200010100
     分析平台 Path： ${CLOUDA_PATH}/T63/cw5ob.T63O1.9.91.1200010100
-    網頁版雲端資料的分享平台： http://140.110.142.5/owncloud/index.php/apps/filesdir=/exp/T63/cw5ob.T63O1.9.91.1200010100
-    You can find current at https://www.dropbox.com/sh/2boigc3hlnyf4iy/lgUdcU5R6F
+    網頁版雲端資料的分享平台：
+    http://140.110.142.5/owncloud/index.php/apps/filesdir=/exp/T63/cw5ob.T63O1.9.91.1200010100
+    You can find current at 
+    https://www.dropbox.com/sh/2boigc3hlnyf4iy/lgUdcU5R6F
          
 ***
 
@@ -58,16 +62,20 @@ There about 10 combinations for 50+y EHTW T63 runs, including ECHAM only, ECHAM/
     ALPS Path： ${ALPS_PATH}/T63/cob.T63O1Z60.10.16.1000010100
     CLOUD Path： ${CLOUD_PATH}/T63/cob.T63O1Z60.10.16.1000010100
     分析平台 Path： ${CLOUDA_PATH}/T63/cob.T63O1Z60.10.16.1000010100
-    網頁版雲端資料的分享平台： http://140.110.142.5/owncloud/index.php/apps/filesdir=/exp/T63/cob.T63O1Z60.10.16.1000010100
-    You can see preliminary analysis at: https://www.dropbox.com/sh/yazf05kfh06ms5d/JTR64EZTfK
+    網頁版雲端資料的分享平台： 
+    http://140.110.142.5/owncloud/index.php/apps/filesdir=/exp/T63/cob.T63O1Z60.10.16.1000010100
+    You can see preliminary analysis at: 
+    https://www.dropbox.com/sh/yazf05kfh06ms5d/JTR64EZTfK
 
 ***
 
 **6. cobST run:**
 
     cobCT.T63O1.10.221.1000010100: 
-    Open all the straits by using porous medium parameterization. Much shorter timestep is needed. 
-    You can find current status at https://www.dropbox.com/sh/v2lauk1j5o4h5og/ZgsW6Ax0yg
+    Open all the straits by using porous medium parameterization. 
+    Much shorter timestep is needed. 
+    You can find current status at 
+    https://www.dropbox.com/sh/v2lauk1j5o4h5og/ZgsW6Ax0yg
 
 ***
 
@@ -79,7 +87,8 @@ There about 10 combinations for 50+y EHTW T63 runs, including ECHAM only, ECHAM/
     OCN dynamically coupled with one column ocean (SIT) at each ATM time step.
     Cold start with default run. 
     ALPS Path： ${ALPS_PATH}/T63/cob.T63O1Z60.10.226.1000010100
-    You can see preliminary analysis at: https://www.dropbox.com/sh/xy1xx275tnh9cnu/AAAu3PrezaQmRwhod2GG_a_Za
+    You can see preliminary analysis at:
+    https://www.dropbox.com/sh/xy1xx275tnh9cnu/AAAu3PrezaQmRwhod2GG_a_Za
 
 ***
 
@@ -91,7 +100,8 @@ There about 10 combinations for 50+y EHTW T63 runs, including ECHAM only, ECHAM/
     OCN dynamically coupled with one column ocean (SIT) at daily interval.
     Cold start with default run. 
     ALPS Path： ${ALPS_PATH}/T63/cod.T63O1Z60.10.238.1000010100
-    You can see preliminary analysis at: https://www.dropbox.com/sh/pbqc1uo5dub7gih/AACG8PNvMKWZLsywDPtVR127a
+    You can see preliminary analysis at: 
+    https://www.dropbox.com/sh/pbqc1uo5dub7gih/AACG8PNvMKWZLsywDPtVR127a
 
 ***
 
@@ -104,7 +114,8 @@ There about 10 combinations for 50+y EHTW T63 runs, including ECHAM only, ECHAM/
     Time: 1000-1049
     Cold start with default run. 
     ALPS Path： ${ALPS_PATH}/T63/cod1m1m1mF.T63O1Z60.10.24.1000010100
-    You can see preliminary analysis at: https://www.dropbox.com/sh/jy90wk1qn42ayat/AAA4KsIwS75wau-Kdt4rvBjVa
+    You can see preliminary analysis at: 
+    https://www.dropbox.com/sh/jy90wk1qn42ayat/AAA4KsIwS75wau-Kdt4rvBjVa
 
 ***
 
@@ -118,7 +129,8 @@ There about 10 combinations for 50+y EHTW T63 runs, including ECHAM only, ECHAM/
     Cold start with qflux adjustment run. 
     The q-flux is derived from the above "cod1m1m1mF" run using 1040-1049 data. 
     ALPS Path： ${ALPS_PATH}/T63/codq.T63O1Z60.10.24.1000010100
-    You can see preliminary analysis at: https://www.dropbox.com/sh/4mo7ffdx52l8wl8/AAD2eHAZgkK4afskCWLMlPkla
+    You can see preliminary analysis at: 
+    https://www.dropbox.com/sh/4mo7ffdx52l8wl8/AAD2eHAZgkK4afskCWLMlPkla
     
 ***
 
@@ -132,6 +144,7 @@ There about 10 combinations for 50+y EHTW T63 runs, including ECHAM only, ECHAM/
     Time: 1000-1014
     Cold start with high-current killer run. 
     ALPS Path： ${ALPS_PATH}/T63/cod.T63O1Z60.10.334.1000010100
-    You can see preliminary analysis at: https://www.dropbox.com/sh/kli6ypbbze01c7l/AAADUsy7wqlfR1KGXEOi3E3Oa
+    You can see preliminary analysis at: 
+    https://www.dropbox.com/sh/kli6ypbbze01c7l/AAADUsy7wqlfR1KGXEOi3E3Oa
     https://www.dropbox.com/s/0beapkh6lzfpesd/cod.T63O1Z60.10.334.sitwt-obswt.tend.Global.jpg
   
