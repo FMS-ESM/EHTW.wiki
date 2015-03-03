@@ -6,7 +6,8 @@ There about 10 combinations for 50+y EHTW T63 runs, including ECHAM only, ECHAM/
     Resolution: T63
     Time: 1000-1049
     ALPS Path： ${ALPS_PATH}/T63/cl.T63L31.10.24.1000010100
-    You can find current status at https://www.dropbox.com/sh/bj66w0ig2ruy43f/AAA-EGz_d2gDldREORoBY3JEa
+    You can find current status at 
+    https://www.dropbox.com/sh/bj66w0ig2ruy43f/AAA-EGz_d2gDldREORoBY3JEa
 
 ***
 
