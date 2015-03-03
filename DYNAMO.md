@@ -84,9 +84,11 @@
     http://140.110.142.5/owncloud/index.php/apps/filesdir=/exp/mjo2011eraia_v9.87/
     a1bpt.T106L31.9.81.mjo2011eraia_v9.87.yyyymmdd
     * CLOUD Path：
-    ${CLOUD_PATH}/mjo2011eraia_v9.87/a1bpt.T106L31.9.81.mjo2011eraia_v9.87.yyyymmdd
+    ${CLOUD_PATH}/mjo2011eraia_v9.87/
+    a1bpt.T106L31.9.81.mjo2011eraia_v9.87.yyyymmdd
     * 分析平台 Path：
-    ${CLOUDA_PATH}/mjo2011eraia_v9.87/a1bpt.T106L31.9.81.mjo2011eraia_v9.87.yyyymmdd
+    ${CLOUDA_PATH}/mjo2011eraia_v9.87/
+    a1bpt.T106L31.9.81.mjo2011eraia_v9.87.yyyymmdd
     
 ***
 
@@ -100,9 +102,11 @@
     http://140.110.142.5/owncloud/index.php/apps/filesdir=/exp/mjo2011eraia_v9.87/
     a1bsti10d1d.T106.9.81.mjo2011eraia_v9.87.yyyymmdd
     * CLOUD Path：
-    ${CLOUD_PATH}/mjo2011eraia_v9.87/a1bsti10d1d.T106.9.81.mjo2011eraia_v9.87.yyyymmdd
+    ${CLOUD_PATH}/mjo2011eraia_v9.87/
+    a1bsti10d1d.T106.9.81.mjo2011eraia_v9.87.yyyymmdd
     * 分析平台 Path：
-    ${CLOUDA_PATH}/mjo2011eraia_v9.87/a1bsti10d1d.T106.9.81.mjo2011eraia_v9.87.yyyymmdd
+    ${CLOUDA_PATH}/mjo2011eraia_v9.87/
+    a1bsti10d1d.T106.9.81.mjo2011eraia_v9.87.yyyymmdd
     
 ***
 
