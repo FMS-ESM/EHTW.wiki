@@ -86,7 +86,7 @@
     
 ***
 
-3. Persistent SST 
+**3. Persistent SST **
 
     (a1bpt)
     Using TMI daily SST and ncep_r2 seaice.
@@ -105,7 +105,7 @@
     
 ***
 
-4. 1-d ocn 10d Nudging 
+**4. 1-d ocn 10d Nudging **
 
     (AGCM+1D Ocean with 10d nudging)(ECHAM/SIT)(a1bsti10d1d)
     Using TMI daily SST and ncep_r2 seaice and Ishii ocean profile data, 
@@ -125,7 +125,7 @@
     
 ***
 
-5. 3-d ocn No Nudging
+**5. 3-d ocn No Nudging**
 
     (AGCM+3D Ocean with No nudging)(ECHAM/SIT/TIMCOM)(a1bobtinn)
     Using TMI daily SST and ncep_r2 seaice and Ishii ocean profile data, 
@@ -143,7 +143,7 @@
     
 ***
 
-6. 3-d ocn 10d Nudging
+**6. 3-d ocn 10d Nudging**
 
     (AGCM+3D Ocean with 10d nudging)(ECHAM/SIT/TIMCOM)(a1bobti10d)
     Using TMI daily SST and ncep_r2 seaice and Ishii ocean profile data, 
