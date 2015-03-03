@@ -1,0 +1,2 @@
+Recently, objectives Taiwanese scientists have integrated an atmosphere-ocean coupled model, named as **E**uropean**H**amburg **T**ai**W**an Earth System Model.
+This EHTW ESM model has been used for present climate simulation, future climate simulation, hindcast and 45-d forecast. Further development will be focused on extended forecast (>7-d). Various ways for handling the bottom boundaries (ocean, ice and land) of the atmosphere will be explored.
