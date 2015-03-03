@@ -78,4 +78,5 @@
     https://www.dropbox.com/sh/rdnoi3pr2l5fgv9/AABfVnJ5agG2YMng7Wkv-Ac9a 
 
      data:
-     alps6:/home/u40bjt00/exp/obng63/pn1obngCT.T63O1Z60.10.226.obng63.1981010100 (seems deleted by system)
+     alps6:/home/u40bjt00/exp/obng63/pn1obngCT.T63O1Z60.10.226.obng63.1981010100
+     (seems deleted by system)
