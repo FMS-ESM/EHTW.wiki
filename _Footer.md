@@ -1,2 +1,0 @@
-EHTW introduction
-Model description
