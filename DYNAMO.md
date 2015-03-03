@@ -1,6 +1,6 @@
 **Nudging run:**
 
-    1) Daily SST (Prescribed TMI SST)(ECHAM)
+**1. Daily SST (Prescribed TMI SST)(ECHAM)**
        Resolution: T106(~125km)
        Time: 2011.09-2011.12
 
